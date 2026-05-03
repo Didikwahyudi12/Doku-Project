@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>doku.project - Undangan Digital</title>
+
+  <!-- Font Aesthetic -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#b76e79;
+      --secondary:#6d597a;
+      --accent:#e6ccb2;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #b76e79, #6d597a);
+      color: #ffffff;
+    }
+
+    .overlay {
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      color: var(--secondary);
+    }
+
+    .caption {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.7;
+      color:#555;
+    }
+
+    section { padding: 50px 20px; text-align: center; }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      color:white;
+      transition: 0.3s;
+    }
+
+    .btn-wa { background:#25D366; }
+    .btn-demo { background:var(--primary); }
+
+    .btn:hover { transform: scale(1.07); }
+
+    .catalog {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .template {
+      background:white;
+      border-radius:15px;
+      width:250px;
+      box-shadow:0 6px 15px rgba(0,0,0,0.08);
+      overflow:hidden;
+      text-align:left;
+    }
+
+    .template img {
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .template-content { padding:15px; }
+
+    .badge {
+      display:inline-block;
+      background:var(--accent);
+      padding:5px 10px;
+      border-radius:20px;
+      font-size:12px;
+      margin-bottom:10px;
+    }
+
+    footer {
+      background: var(--secondary);
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    .wa-float{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:15px;
+      border-radius:50%;
+      text-decoration:none;
+    }
+  
+    /* Animated gradient */
+    body {
+      background: linear-gradient(270deg, #b76e79, #6d597a, #9a8c98);
+      background-size: 600% 600%;
+      animation: gradientMove 12s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Glass effect */
+    .template, header, section {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* Button glow */
+    .btn {
+      box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+
+    .btn:hover {
+      box-shadow: 0 0 20px rgba(255,255,255,0.6);
+      transform: scale(1.08);
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="overlay">
+
+<header>
+  <h1>doku.project</h1>
+  <p class="caption">
+    Hadirkan undangan digital elegan, modern, dan berkelas untuk momen spesialmu.
+    Praktis, hemat, dan bisa langsung dibagikan hanya dengan satu klik.
+    Tersedia berbagai tema menarik yang bisa disesuaikan dengan gaya kamu.
+  </p>
+
+  <a href="https://wa.me/6285348864398" class="btn btn-wa">Chat WhatsApp</a>
+</header>
+
+<section>
+  <h2>Katalog Demo Undangan</h2>
+
+  <div class="catalog">
+
+    <div class="template">
+      <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486">
+      <div class="template-content">
+        <span class="badge">Elegant</span>
+        <h3>Demo 1</h3>
+        <a href="https://id.sudahnikah.com/s/1172795/the-wedding-of-yuda--novi/113?kpd=Bapak+Budi" target="_blank" class="btn btn-demo">Lihat Demo</a>
+      </div>
+    </div>
+
+    <div class="template">
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+      <div class="template-content">
+        <span class="badge">Minimalist</span>
+        <h3>Demo 2</h3>
+        <a href="https://id.sudahnikah.com/s/1311718/the-wedding-of-ijo--robiatul/467?kpd=Radit+dan+Keluarga" target="_blank" class="btn btn-demo">Lihat Demo</a>
+      </div>
+    </div>
+
+    <div class="template">
+      <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866">
+      <div class="template-content">
+        <span class="badge">Luxury</span>
+        <h3>Demo 3</h3>
+        <a href="https://id.sudahnikah.com/s/1278608/the-wedding-of-muhamad--tika/344?kpd=Pak+Putra+S.Pd" target="_blank" class="btn btn-demo">Lihat Demo</a>
+      </div>
+    </div>
+
+    <div class="template">
+      <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed">
+      <div class="template-content">
+        <span class="badge">Classic</span>
+        <h3>Demo 4</h3>
+        <a href="https://id.sudahnikah.com/s/1270301/the-wedding-of-hadi--desi/191?kpd=Bapak+Budi" target="_blank" class="btn btn-demo">Lihat Demo</a>
+      </div>
+    </div>
+
+    <div class="template">
+      <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf">
+      <div class="template-content">
+        <span class="badge">Romantic</span>
+        <h3>Demo 5</h3>
+        <a href="https://id.sudahnikah.com/s/1233725/the-wedding-of-frengky--vita/421?kpd=Bapak+Budi" target="_blank" class="btn btn-demo">Lihat Demo</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Kenapa Pilih doku.project?</h2>
+  <p class="caption">
+    ✔ Desain aesthetic & premium<br>
+    ✔ Banyak pilihan tema<br>
+    ✔ Bisa custom sesuai keinginan<br>
+    ✔ Proses cepat & mudah<br>
+    ✔ Cocok untuk semua acara spesial
+  </p>
+</section>
+
+<section>
+  <h2>Masih Banyak Tema Lainnya</h2>
+  <p class="caption">
+    Kami menyediakan berbagai pilihan tema seperti Elegant, Minimalist, Luxury, Islamic, Floral, Modern, hingga Custom sesuai keinginanmu.
+    Pilih gaya favoritmu dan buat undanganmu jadi lebih berkesan.
+  </p>
+</section>
+
+<section>
+  <h2>Pesan Sekarang</h2>
+  <a href="https://wa.me/6285348864398" class="btn btn-wa">Order via WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 doku.project</p>
+</footer>
+
+</div>
+
+<a href="https://wa.me/6285348864398" class="wa-float">💬</a>
+
+</body>
+</html>
